@@ -29,13 +29,15 @@ happens to you.
 
 ## Download
 
-**[Last Human v1.5.1](https://github.com/hugonl31/Last_Human/releases/latest)**: the 64 KB cartridge ROM
+**[Last Human v1.5.2](https://github.com/hugonl31/Last_Human/releases/latest)**: the 64 KB cartridge ROM
 (`Last_Human.bin`), the screen overlay (`Last_Human_overlay.png`) and the UVMC2 edition (`Last_Human_UVMC2.um2`,
 see [below](#uvmc2-edition)). To try it right away,
 [Vectrex_EMU](https://github.com/hugonl31/Vectrex_EMU/releases/latest) (v1.6.8 or newer) for Windows, macOS and Linux
 has both editions of Last Human and its overlay already in it.
 
-**New in v1.5.1:** the UVMC2 edition's cinematics show their text complete in Vectrex_EMU (up to v2.0.7 it left out the
+**New in v1.5.2:** the level label no longer touches the time bar on a real Vectrex (both editions).
+
+**v1.5.1:** the UVMC2 edition's cinematics show their text complete in Vectrex_EMU (up to v2.0.7 it left out the
 top left of letters, most visibly in GAME OVER; a real Vectrex always showed them whole). The 6809 cartridge is unchanged.
 
 **v1.5.0:** rapid fire and triple shot now stack, shield bots turn slower so you can get round them,
